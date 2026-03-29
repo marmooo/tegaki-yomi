@@ -1,4 +1,4 @@
-const cacheName = "2026-02-22 00:00";
+const cacheName = "2026-03-30 00:00";
 const urlsToCache = [
   "/tegaki-yomi/index.js",
   "/tegaki-yomi/worker.js",
